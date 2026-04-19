@@ -6,6 +6,7 @@ import Home from "./pages/Home";
 import Menu from "./pages/Menu";
 import Events from "./pages/Events";
 import Contact from "./pages/Contact";
+import { Analytics } from "@vercel/analytics/react"
 
 function App() {
   return (
